@@ -1,4 +1,4 @@
-# Lumenworld
+[![Lumenworld for Windows](lumenworld.png)](https://github.com/josiahhoward09-stack/Lumenworld/releases/latest/download/Lumenworld-Setup.exe)
 
 Explore a planet built from hexagonal blocks. Grow a farm, dig through the hills, or invite friends to build alongside you.
 
