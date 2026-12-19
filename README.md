@@ -11,10 +11,16 @@ Build on a planet made of hexagonal blocks. Plant wheat by the sea, light a tunn
 ### Start playing
 
 1. Run **PlanetCraft-Setup.exe** on a 64-bit PC running Windows 10 or newer. Allow about 1.5 GB for the game. Setup verifies the download and adds desktop and Start menu shortcuts.
-2. Choose **Play** and create a world, or open a save in **My Worlds**. Use **Update** on the title screen to keep your game current. Your existing worlds, accounts and texture packs stay on your computer.
+2. Open **My Worlds** to start a new world or return to a save. On older copies, including Lumenworld, choose **Update** on the title screen and let the game restart. Your existing worlds, accounts and texture packs stay on your computer.
 3. To play together, choose **Sign In → Create Account**, then **Multiplayer → Add Server**. Enter your host’s server name on the same local network or a reachable address they share privately. Some servers require the owner’s approval.
 
 A `.host` name is an in-game shortcut. Discovery works on the same network. There is no public relay. Accounts use a local email sign-in with no email recovery service. Keep a private backup with **Export Account** and never share your account file or password.
+
+### Make your explorer
+
+![Six PlanetCraft explorers wearing different outfits and accessories](explorers.png)
+
+Select **Customize** on the title screen to mix skin tones, hair colors, eye colors, coats, scarves, hats and back accessories. Drag to turn your explorer or click **Shuffle** to try a new combination. **Reset** brings back your saved look. Choose **Save look** to keep it and show friends in multiplayer.
 
 ### Controls
 
